@@ -1,5 +1,4 @@
 # Cyjurii Intern Portal
-# Cyjurii Intern Portal
 
 A React-based portal for interns at [www.cyjurii.work](https://www.cyjurii.work).
 
